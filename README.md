@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="#overview">Overview</a> •
-  <a href="#changelog">Changelog</a> •
+  <a href="../../blob/main/CHANGELOG.md">Changelog</a>
   <a href="#suggestions">Suggestions</a> •
   <a href="#issues">Issues</a>
 </p>
