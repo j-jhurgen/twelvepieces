@@ -29,6 +29,8 @@ Last major update; 24/12/2026
 > [!IMPORTANT]
 > Nothing enters the mod without J.H. Jhurgen's (J.Hog) approval.
 
+---
+
 ## Suggestions and Issues
 
 Suggestions and bug reports are tracked as GitHub Issues - each submission keeps its own status and type tags.
