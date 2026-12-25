@@ -31,17 +31,16 @@ Last major update; 24/12/2026
 
 ## Suggestions and Issues
 
-Suggestions and bug reports are tracked as GitHub Issues, not as conversations that need to be bumped to stay visible. Each submission keeps its own status and type tags, so a new comment does not make an older submission more important or reset its place in the review queue.
-
+Suggestions and bug reports are tracked as GitHub Issues - each submission keeps its own status and type tags.
 ### Suggestions
 
-Open one Issue per suggestion. Give it a specific title and describe the problem or opportunity, the proposed change, and any examples or images that help explain it. Check for an existing suggestion first; add your support to that Issue rather than creating a duplicate.
+Open one Issue per suggestion. Give it a specific or summarised title and describe the proposed change, and any examples or images that help explain it. Check for an existing suggestion first; add your support to that Issue rather than creating a new Issue.
 
-Suggestions are reviewed from the oldest pending submission forward. Reactions can show community interest, but they do not decide approval or let a submission jump the queue. Keep discussion and updates on the original Issue; its status, not its latest comment, shows where it stands.
+Suggestions are reviewed from the oldest **pending** submission forward. Keep discussion and updates on the original Issue - its progress shown in the status.
 
 ### Issues
 
-Use an Issue to report a bug or other problem. Include steps to reproduce it, what you expected, what happened, and relevant version details or images. Keep one problem per Issue where possible, and add new information to the original report.
+Open one Issue to report a bug or other problem. Include steps to reproduce it, what you expected, what happened, and relevant version details or images. New information or workarounds will be added to the original Issue.
 
 Tag each Issue by type:
 
@@ -62,4 +61,4 @@ These tags describe the area affected, not the Issue's priority or review status
 | Released | Included in the mod |
 | Not planned | Reviewed, but not currently intended for the mod |
 
-If you're submitting files or a completed contribution, open a **pull request** as well. A suggestion or Issue is not approval to begin work or a guarantee that it will be included.
+If you're submitting files or a completed contribution, open a **pull request** as well.
