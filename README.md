@@ -38,20 +38,20 @@ Suggestions and bug reports are tracked as GitHub Issues - each submission keeps
 
 Open one Issue per suggestion. Give it a specific or summarised title and describe the proposed change, and any examples or images that help explain it. Check for an existing suggestion first; add your support to that Issue rather than creating a new Issue.
 
-Suggestions are reviewed from the oldest **pending** submission forward. Keep discussion and updates on the original Issue - its progress shown in the status.
+New Issues are automatically tagged `pending`. Suggestions are reviewed from the oldest pending submission forward. Keep discussion and updates on the original Issue - its progress is shown in the status. Only the repository owner manages Issue tags and review status.
 
 ### Issues
 
 Open one Issue to report a bug or other problem. Include steps to reproduce it, what you expected, what happened, and relevant version details or images. New information or workarounds will be added to the original Issue.
 
-Tag each Issue by type:
+Describe the affected area in the Issue; the repository owner applies type tags during review.
 
 | Tag | Use for |
 |---|---|
 | `META` | Mod systems and mechanics, balance, progression, events, interface, performance, or server behavior |
 | `CONTENT` | Items, blocks, mobs, structures, world generation, text, sounds, visuals, or other in-game content |
 
-These tags describe the area affected, not the Issue's priority or review status. If a submission spans both areas, use the tag that best describes its main focus.
+These tags describe the area affected, not the Issue's priority or review status. If a submission spans both areas, mention the area that best describes its main focus.
 
 ### Review status
 
@@ -63,4 +63,4 @@ These tags describe the area affected, not the Issue's priority or review status
 | Released | Included in the mod |
 | Not planned | Reviewed, but not currently intended for the mod |
 
-If you're submitting files or a completed contribution, open a **pull request** as well.
+Use Issues for suggestions and bug reports. Pull requests are reviewed at the repository owner's discretion and may be closed without merging.
